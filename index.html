@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IwayShoppe - Premium Shopping Experience | Fashion, Electronics & More</title>
+    <meta name="description" content="IwayShoppe - Luxury Online Shopping. Fashion, Electronics, FMCG, Mini Mart - Best Deals & Premium Quality Products">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+    
+    <!-- Swiper for Carousel -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛍️</text></svg>">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-screen" id="loaderScreen">
+        <div class="loader-content">
+            <div class="loader-cube">
+                <div class="cube-face front">🛍️</div>
+                <div class="cube-face back">✨</div>
+                <div class="cube-face top">💎</div>
+                <div class="cube-face bottom">🎁</div>
+                <div class="cube-face left">⭐</div>
+                <div class="cube-face right">🛒</div>
+            </div>
+            <h2 class="loader-text">IwayShoppe</h2>
+            <p class="loader-subtitle">Luxury Shopping Experience</p>
+        </div>
+    </div>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="marquee">
+            <span>🎉 MEGA SALE: Up to 80% OFF on Fashion &nbsp; • &nbsp; 🚚 Free Shipping Above ₹499 &nbsp; • &nbsp; 💎 Premium Quality Guaranteed &nbsp; • &nbsp; 🎁 Extra 10% OFF on First Order Use Code: WELCOME10 &nbsp; • &nbsp; ⚡ Lightning Deals Every Hour</span>
+            <span>🎉 MEGA SALE: Up to 80% OFF on Fashion &nbsp; • &nbsp; 🚚 Free Shipping Above ₹499 &nbsp; • &nbsp; 💎 Premium Quality Guaranteed &nbsp; • &nbsp; 🎁 Extra 10% OFF on First Order Use Code: WELCOME10 &nbsp; • &nbsp; ⚡ Lightning Deals Every Hour</span>
+        </div>
+    </div>
+
+    <!-- Top Header -->
+    <div class="top-header">
+        <div class="container">
+            <div class="top-header-left">
+                <a href="#" class="top-link"><i class="fas fa-phone"></i> +91 98765 43210</a>
+                <a href="mailto:care@iwayshoppe.com" class="top-link"><i class="fas fa-envelope"></i> care@iwayshoppe.com</a>
+            </div>
+            <div class="top-header-right">
+                <a href="#" class="top-link"><i class="fas fa-truck"></i> Track Order</a>
+                <a href="#" class="top-link"><i class="fas fa-store"></i> Sell on IwayShoppe</a>
+                <div class="language-select">
+                    <i class="fas fa-globe"></i>
+                    <select>
+                        <option>English</option>
+                        <option>हिन्दी</option>
+                        <option>বাংলা</option>
+                    </select>
+                </div>
+                <div class="currency-select">
+                    <i class="fas fa-rupee-sign"></i>
+                    <select>
+                        <option>INR</option>
+                        <option>USD</option>
+                        <option>EUR</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="logo-sparkle">✨</span>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Iway<span>Shoppe</span></h1>
+                        <small>Premium Collection</small>
+                    </div>
+                </a>
+
+                <!-- Search Bar -->
+                <div class="search-wrapper">
+                    <div class="search-box">
+                        <select class="search-category">
+                            <option>All Categories</option>
+                            <option>Fashion</option>
+                            <option>Electronics</option>
+                            <option>FMCG</option>
+                            <option>Mini Mart</option>
+                            <option>Garments</option>
+                        </select>
+                        <input type="text" id="searchInput" placeholder="Search for products, brands and more..." />
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i>
+                            <span>Search</span>
+                        </button>
+                    </div>
+                    <div class="search-suggestions">
+                        <span>Trending:</span>
+                        <a href="#">Magnetic Shoes</a>
+                        <a href="#">Power Prash</a>
+                        <a href="#">Face Wash</a>
+                        <a href="#">Immunity Booster</a>
+                    </div>
+                </div>
+
+                <!-- Header Icons -->
+                <div class="header-icons">
+                    <a href="#" class="header-icon" title="Login/Register">
+                        <i class="fas fa-user"></i>
+                        <span>Account</span>
+                    </a>
+                    <a href="#" class="header-icon" title="Wishlist">
+                        <i class="fas fa-heart"></i>
+                        <span>Wishlist</span>
+                        <span class="icon-badge">3</span>
+                    </a>
+                    <a href="#" class="header-icon cart-icon" title="Cart" onclick="toggleCart(); return false;">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Cart</span>
+                        <span class="icon-badge cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Category Navigation -->
+        <nav class="category-nav">
+            <div class="container">
+                <ul class="category-list">
+                    <li class="category-item mega-menu">
+                        <a href="#"><i class="fas fa-th-large"></i> All Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-dropdown">
+                            <div class="mega-col">
+                                <h4>Fashion</h4>
+                                <a href="#">Men's Clothing</a>
+                                <a href="#">Women's Fashion</a>
+                                <a href="#">Kids Wear</a>
+                                <a href="#">Accessories</a>
+                            </div>
+                            <div class="mega-col">
+                                <h4>Electronics</h4>
+                                <a href="#">Mobiles</a>
+                                <a href="#">Laptops</a>
+                                <a href="#">Headphones</a>
+                                <a href="#">Smart Watches</a>
+                            </div>
+                            <div class="mega-col">
+                                <h4>FMCG</h4>
+                                <a href="#">Health Care</a>
+                                <a href="#">Personal Care</a>
+                                <a href="#">Supplements</a>
+                                <a href="#">Beauty Products</a>
+                            </div>
+                            <div class="mega-col">
+                                <h4>Home & Living</h4>
+                                <a href="#">Mini Mart</a>
+                                <a href="#">Kitchen</a>
+                                <a href="#">Decor</a>
+                                <a href="#">Furniture</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="category-item"><a href="#"><i class="fas fa-tshirt"></i> Fashion</a></li>
+                    <li class="category-item"><a href="#"><i class="fas fa-mobile-alt"></i> Electronics</a></li>
+                    <li class="category-item"><a href="#"><i class="fas fa-spa"></i> FMCG</a></li>
+                    <li class="category-item"><a href="#"><i class="fas fa-store"></i> Mini Mart</a></li>
+                    <li class="category-item"><a href="#"><i class="fas fa-shirt"></i> Garments</a></li>
+                    <li class="category-item hot"><a href="#"><i class="fas fa-fire"></i> New Trends</a></li>
+                    <li class="category-item deal"><a href="#"><i class="fas fa-bolt"></i> Today's Deals</a></li>
+                    <li class="category-item"><a href="#"><i class="fas fa-gift"></i> Offers</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with 3D Carousel -->
+    <section class="hero-section" id="hero">
+        <!-- Floating 3D Shapes -->
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+
+        <div class="swiper heroSwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide hero-slide slide-1">
+                    <div class="hero-content">
+                        <div class="hero-text" data-aos="fade-right">
+                            <span class="hero-badge">🔥 Mega Festival Sale</span>
+                            <h1 class="hero-title">Fashion <span class="gradient-text">Revolution</span><br>2026</h1>
+                            <p class="hero-desc">Discover the latest trends in fashion with up to 80% off on premium collections. Style that defines you.</p>
+                            <div class="hero-buttons">
+                                <a href="#products" class="btn btn-primary">
+                                    <span>Shop Now</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                                <a href="#" class="btn btn-secondary">
+                                    <i class="fas fa-play"></i>
+                                    <span>Watch Story</span>
+                                </a>
+                            </div>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <h3>10K+</h3>
+                                    <p>Happy Customers</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>5K+</h3>
+                                    <p>Products</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>4.9★</h3>
+                                    <p>Rating</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-image" data-aos="fade-left">
+                            <div class="hero-image-wrap">
+                                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700&q=80" alt="Fashion">
+                                <div class="floating-card card-1">
+                                    <i class="fas fa-tag"></i>
+                                    <div>
+                                        <small>Best Deal</small>
+                                        <strong>80% OFF</strong>
+                                    </div>
+                                </div>
+                                <div class="floating-card card-2">
+                                    <i class="fas fa-shipping-fast"></i>
+                                    <div>
+                                        <small>Free Delivery</small>
+                                        <strong>Above ₹499</strong>
+                                    </div>
+                                </div>
+                                <div class="floating-card card-3">
+                                    <i class="fas fa-star"></i>
+                                    <div>
+                                        <small>Rating</small>
+                                        <strong>4.9/5</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="swiper-slide hero-slide slide-2">
+                    <div class="hero-content">
+                        <div class="hero-text" data-aos="fade-right">
+                            <span class="hero-badge">⚡ Flash Sale</span>
+                            <h1 class="hero-title">Premium <span class="gradient-text">Electronics</span><br>Collection</h1>
+                            <p class="hero-desc">Latest gadgets, smartphones, and accessories at unbeatable prices. Tech that transforms your life.</p>
+                            <div class="hero-buttons">
+                                <a href="#products" class="btn btn-primary">
+                                    <span>Explore</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                                <a href="#" class="btn btn-secondary">
+                                    <i class="fas fa-gift"></i>
+                                    <span>View Offers</span>
+                                </a>
+                            </div>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <h3>1000+</h3>
+                                    <p>Tech Products</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>24/7</h3>
+                                    <p>Support</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>100%</h3>
+                                    <p>Genuine</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-image" data-aos="fade-left">
+                            <div class="hero-image-wrap">
+                                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700&q=80" alt="Electronics">
+                                <div class="floating-card card-1">
+                                    <i class="fas fa-bolt"></i>
+                                    <div>
+                                        <small>Flash Sale</small>
+                                        <strong>70% OFF</strong>
+                                    </div>
+                                </div>
+                                <div class="floating-card card-2">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <div>
+                                        <small>Warranty</small>
+                                        <strong>2 Years</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="swiper-slide hero-slide slide-3">
+                    <div class="hero-content">
+                        <div class="hero-text" data-aos="fade-right">
+                            <span class="hero-badge">💎 Luxury Collection</span>
+                            <h1 class="hero-title">Health & <span class="gradient-text">Wellness</span><br>Essentials</h1>
+                            <p class="hero-desc">Premium health products, supplements and personal care items for a better lifestyle.</p>
+                            <div class="hero-buttons">
+                                <a href="#products" class="btn btn-primary">
+                                    <span>Shop Now</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                                <a href="#" class="btn btn-secondary">
+                                    <i class="fas fa-info-circle"></i>
+                                    <span>Learn More</span>
+                                </a>
+                            </div>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <h3>500+</h3>
+                                    <p>Health Items</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>Pure</h3>
+                                    <p>Ingredients</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>Certified</h3>
+                                    <p>Products</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-image" data-aos="fade-left">
+                            <div class="hero-image-wrap">
+                                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=700&q=80" alt="Health">
+                                <div class="floating-card card-1">
+                                    <i class="fas fa-heart"></i>
+                                    <div>
+                                        <small>Health First</small>
+                                        <strong>100% Safe</strong>
+                                    </div>
+                                </div>
+                                <div class="floating-card card-2">
+                                    <i class="fas fa-leaf"></i>
+                                    <div>
+                                        <small>Natural</small>
+                                        <strong>Organic</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </section>
+
+    <!-- Features Strip -->
+    <section class="features-strip">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-box" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+                    <div class="feature-text">
+                        <h4>Free Shipping</h4>
+                        <p>On orders above ₹499</p>
+                    </div>
+                </div>
+                <div class="feature-box" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-icon"><i class="fas fa-undo-alt"></i></div>
+                    <div class="feature-text">
+                        <h4>Easy Returns</h4>
+                        <p>7 Days return policy</p>
+                    </div>
+                </div>
+                <div class="feature-box" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+                    <div class="feature-text">
+                        <h4>Secure Payment</h4>
+                        <p>100% Protected</p>
+                    </div>
+                </div>
+                <div class="feature-box" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <div class="feature-text">
+                        <h4>24/7 Support</h4>
+                        <p>Dedicated Help</p>
+                    </div>
+                </div>
+                <div class="feature-box" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                    <div class="feature-text">
+                        <h4>Premium Quality</h4>
+                        <p>Verified Products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Categories Section -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Explore</span>
+                <h2 class="section-title">Popular <span class="gradient-text">Categories</span></h2>
+                <p class="section-desc">Shop from our wide range of carefully curated categories</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-aos="flip-left" data-aos-delay="0">
+                    <div class="category-card-inner">
+                        <div class="category-icon-wrap gradient-1">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&q=80" alt="Fashion">
+                        </div>
+                        <h3>Fashion</h3>
+                        <p>500+ Products</p>
+                        <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="category-card-inner">
+                        <div class="category-icon-wrap gradient-2">
+                            <img src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=300&q=80" alt="Electronics">
+                        </div>
+                        <h3>Electronics</h3>
+                        <p>1000+ Products</p>
+                        <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="category-card-inner">
+                        <div class="category-icon-wrap gradient-3">
+                            <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=300&q=80" alt="FMCG">
+                        </div>
+                        <h3>FMCG</h3>
+                        <p>300+ Products</p>
+                        <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="category-card-inner">
+                        <div class="category-icon-wrap gradient-4">
+                            <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=300&q=80" alt="Mini Mart">
+                        </div>
+                        <h3>Mini Mart</h3>
+                        <p>800+ Products</p>
+                        <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="category-card-inner">
+                        <div class="category-icon-wrap gradient-5">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&q=80" alt="Watches">
+                        </div>
+                        <h3>Watches</h3>
+                        <p>200+ Products</p>
+                        <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="category-card" data-aos="flip-left" data-aos-delay="500">
+                    <div class="category-card-inner">
+                        <div class="category-icon-wrap gradient-6">
+                            <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=300&q=80" alt="Beauty">
+                        </div>
+                        <h3>Beauty</h3>
+                        <p>400+ Products</p>
+                        <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flash Sale Banner with Countdown -->
+    <section class="flash-sale-section">
+        <div class="container">
+            <div class="flash-sale-banner" data-aos="zoom-in">
+                <div class="flash-sale-content">
+                    <div class="flash-sale-left">
+                        <div class="flash-icon-wrap">
+                            <i class="fas fa-bolt flash-icon"></i>
+                        </div>
+                        <div>
+                            <h3>⚡ FLASH SALE</h3>
+                            <p>Ends in:</p>
+                        </div>
+                    </div>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <span id="days">00</span>
+                            <small>Days</small>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <span id="hours">00</span>
+                            <small>Hours</small>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <span id="minutes">00</span>
+                            <small>Minutes</small>
+                        </div>
+                        <div class="countdown-sep">:</div>
+                        <div class="countdown-item">
+                            <span id="seconds">00</span>
+                            <small>Seconds</small>
+                        </div>
+                    </div>
+                    <a href="#products" class="btn btn-white">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Products Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Fresh Arrivals</span>
+                <h2 class="section-title">Latest <span class="gradient-text">Products</span></h2>
+                <p class="section-desc">Brand new products just added to our collection</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="filter-tabs" data-aos="fade-up">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="fashion">Fashion</button>
+                <button class="filter-tab" data-filter="electronics">Electronics</button>
+                <button class="filter-tab" data-filter="health">Health</button>
+                <button class="filter-tab" data-filter="beauty">Beauty</button>
+            </div>
+
+            <div class="products-grid" id="latestProducts">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+
+            <div class="section-footer" data-aos="fade-up">
+                <a href="#" class="btn btn-outline">View All Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banners -->
+    <section class="promo-banners-section">
+        <div class="container">
+            <div class="promo-banners-grid">
+                <div class="promo-banner promo-big" data-aos="fade-right">
+                    <div class="promo-content">
+                        <span class="promo-tag">Limited Time</span>
+                        <h3>Summer Fashion<br>Collection</h3>
+                        <p>Up to 70% OFF</p>
+                        <a href="#" class="btn btn-light">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80" alt="Fashion Sale" class="promo-img">
+                </div>
+                <div class="promo-banner-column">
+                    <div class="promo-banner promo-small" data-aos="fade-left">
+                        <div class="promo-content">
+                            <span class="promo-tag tag-2">New</span>
+                            <h3>Smart Watches</h3>
+                            <p>From ₹999</p>
+                            <a href="#" class="promo-link">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Smart Watch" class="promo-img">
+                    </div>
+                    <div class="promo-banner promo-small promo-dark" data-aos="fade-left" data-aos-delay="200">
+                        <div class="promo-content">
+                            <span class="promo-tag tag-3">Hot Deal</span>
+                            <h3>Headphones</h3>
+                            <p>50% OFF</p>
+                            <a href="#" class="promo-link">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Headphones" class="promo-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bestsellers Section -->
+    <section class="products-section bestsellers-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">🏆 Top Rated</span>
+                <h2 class="section-title">Best <span class="gradient-text">Sellers</span></h2>
+                <p class="section-desc">Most loved products by our customers</p>
+            </div>
+            <div class="products-grid" id="bestsellerProducts">
+                <!-- Products loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Trusted By</span>
+                <h2 class="section-title">Popular <span class="gradient-text">Brands</span></h2>
+            </div>
+            <div class="brands-marquee">
+                <div class="brands-track">
+                    <div class="brand-item"><i class="fab fa-apple"></i><span>Apple</span></div>
+                    <div class="brand-item"><i class="fab fa-google"></i><span>Google</span></div>
+                    <div class="brand-item"><i class="fab fa-amazon"></i><span>Amazon</span></div>
+                    <div class="brand-item"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
+                    <div class="brand-item"><i class="fab fa-meta"></i><span>Meta</span></div>
+                    <div class="brand-item"><i class="fab fa-spotify"></i><span>Spotify</span></div>
+                    <div class="brand-item"><i class="fab fa-adobe"></i><span>Adobe</span></div>
+                    <div class="brand-item"><i class="fab fa-paypal"></i><span>PayPal</span></div>
+                    <!-- Duplicate -->
+                    <div class="brand-item"><i class="fab fa-apple"></i><span>Apple</span></div>
+                    <div class="brand-item"><i class="fab fa-google"></i><span>Google</span></div>
+                    <div class="brand-item"><i class="fab fa-amazon"></i><span>Amazon</span></div>
+                    <div class="brand-item"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
+                    <div class="brand-item"><i class="fab fa-meta"></i><span>Meta</span></div>
+                    <div class="brand-item"><i class="fab fa-spotify"></i><span>Spotify</span></div>
+                    <div class="brand-item"><i class="fab fa-adobe"></i><span>Adobe</span></div>
+                    <div class="brand-item"><i class="fab fa-paypal"></i><span>PayPal</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- This Week Deals Section -->
+    <section class="products-section deals-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">⚡ Hot Deals</span>
+                <h2 class="section-title">This Week's <span class="gradient-text">Deals</span></h2>
+                <p class="section-desc">Grab these exclusive offers before they're gone</p>
+            </div>
+            <div class="products-grid" id="weekDeals">
+                <!-- Products loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">❤️ Happy Customers</span>
+                <h2 class="section-title">What Our <span class="gradient-text">Customers Say</span></h2>
+            </div>
+            <div class="swiper testimonialSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Amazing shopping experience! Quality products and fast delivery. IwayShoppe has become my go-to platform for everything I need."</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Priya">
+                                <div>
+                                    <h4>Priya Sharma</h4>
+                                    <small>Verified Buyer</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Best prices and genuine products. The customer service is excellent. I've been shopping here for 2 years and never disappointed!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Rahul">
+                                <div>
+                                    <h4>Rahul Verma</h4>
+                                    <small>Premium Member</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"The 3D product view and detailed descriptions helped me make perfect choices. Love the modern design and smooth checkout process!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Anjali">
+                                <div>
+                                    <h4>Anjali Kapoor</h4>
+                                    <small>Verified Buyer</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Fantastic deals and offers! The flash sales are unbeatable. Quality is top-notch and delivery was super fast. Highly recommend!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Arjun">
+                                <div>
+                                    <h4>Arjun Mehta</h4>
+                                    <small>Regular Customer</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-box" data-aos="zoom-in">
+                <div class="newsletter-left">
+                    <span class="newsletter-emoji">📧</span>
+                    <h2>Subscribe & Get <span class="gradient-text">10% OFF</span></h2>
+                    <p>Join our newsletter and be the first to know about new products, exclusive offers and special discounts.</p>
+                </div>
+                <div class="newsletter-right">
+                    <form class="newsletter-form" onsubmit="return subscribeNewsletter(event)">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit">
+                            <span>Subscribe</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div class="newsletter-features">
+                        <span><i class="fas fa-check-circle"></i> No Spam</span>
+                        <span><i class="fas fa-check-circle"></i> Unsubscribe Anytime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-about">
+                        <a href="index.html" class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-shopping-bag"></i>
+                            </div>
+                            <div class="logo-text">
+                                <h1>Iway<span>Shoppe</span></h1>
+                            </div>
+                        </a>
+                        <p>Your premium online shopping destination. We bring you quality products from top brands at unbeatable prices.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Company Profile</a></li>
+                            <li><a href="#">Gallery</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Customer Service</h4>
+                        <ul>
+                            <li><a href="#">Return Policy</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Shipping Info</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Categories</h4>
+                        <ul>
+                            <li><a href="#">Fashion</a></li>
+                            <li><a href="#">Electronics</a></li>
+                            <li><a href="#">FMCG</a></li>
+                            <li><a href="#">Mini Mart</a></li>
+                            <li><a href="#">Garments</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact Info</h4>
+                        <ul class="contact-list">
+                            <li><i class="fas fa-map-marker-alt"></i> 123, Premium Plaza, Mumbai, India - 400001</li>
+                            <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                            <li><i class="fas fa-envelope"></i> care@iwayshoppe.com</li>
+                            <li><i class="fas fa-clock"></i> Mon-Sun: 9AM - 9PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-payment">
+            <div class="container">
+                <div class="payment-info">
+                    <h4>We Accept:</h4>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fab fa-cc-amex"></i>
+                        <i class="fab fa-cc-discover"></i>
+                        <i class="fab fa-google-pay"></i>
+                        <i class="fab fa-cc-apple-pay"></i>
+                    </div>
+                </div>
+                <div class="app-download">
+                    <h4>Download App:</h4>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn"><i class="fab fa-google-play"></i> <span><small>Get it on</small><strong>Google Play</strong></span></a>
+                        <a href="#" class="app-btn"><i class="fab fa-apple"></i> <span><small>Download on</small><strong>App Store</strong></span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 IwayShoppe. All Rights Reserved. Designed with <i class="fas fa-heart" style="color:#ff4757"></i> for Premium Shopping Experience.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart <span id="cartItemCount">(0)</span></h3>
+            <button onclick="toggleCart()" class="cart-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-basket"></i>
+                <h4>Your cart is empty</h4>
+                <p>Add some products to get started!</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+            <button class="btn btn-primary btn-full">Proceed to Checkout <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="quickViewModal" onclick="closeQuickView(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeQuickView()"><i class="fas fa-times"></i></button>
+            <div class="modal-body" id="quickViewBody"></div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Float Button -->
+    <a href="#" class="whatsapp-float" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Toast Notification -->
+    <div class="toast-notification" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Added to cart!</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
